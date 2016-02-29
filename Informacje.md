@@ -8,6 +8,7 @@ https://docs.google.com/forms/d/1InwsOCmIcQGxVBVUwhX5SWwGd1ON2KNwwZh2u_Pigok/vie
 
 ## Lista obecności:
 
+https://docs.google.com/spreadsheets/d/1Go2I_6TI0asHuubEddvC5tTcCY83yRRKRv1fhMn1N84/edit?usp=sharing
 
 ## Punktacja
 

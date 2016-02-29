@@ -2,6 +2,10 @@
 
 ![kontakt](https://img.shields.io/badge/tba-%40vizja.net-orange.svg)
 
+## Ankieta wstępna
+
+https://docs.google.com/forms/d/1InwsOCmIcQGxVBVUwhX5SWwGd1ON2KNwwZh2u_Pigok/viewform
+
 ## Lista obecności:
 
 

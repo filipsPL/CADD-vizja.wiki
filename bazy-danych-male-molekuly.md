@@ -3,13 +3,13 @@
 
 ## Struktury
 
-* http://zinc.docking.org/ (aspirin)
+* :star: http://zinc.docking.org/ (aspirin)
 * https://pubchem.ncbi.nlm.nih.gov/
 * http://www.chemspider.com/
 * http://www.emolecules.com/
 
 ## Aktywność...
-* https://www.ebi.ac.uk/chembl/ (1-phenyl-2-aminopropane, similarity > 99%)
+* :star:  https://www.ebi.ac.uk/chembl/ (1-phenyl-2-aminopropane, similarity > 99%)
 * Także https://pubchem.ncbi.nlm.nih.gov/ - BioAssay
 * http://www.bindingdb.org/bind/index.jsp
 * http://chemoinfo.ipmc.cnrs.fr/MOLDB/index.html - e-Drug3D offers a facility to explore FDA approved drugs and active metabolites.

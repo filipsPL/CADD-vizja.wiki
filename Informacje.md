@@ -1,10 +1,10 @@
+## Zajęcia
+
+- wtorki, godz. 9:00 - ok. 13:30
+
 ## Kontakt
 
 ![kontakt](https://img.shields.io/badge/unknown-%40vizja.net-orange.svg)
-
-## Ankieta wstępna
-
-https://docs.google.com/forms/d/1InwsOCmIcQGxVBVUwhX5SWwGd1ON2KNwwZh2u_Pigok/viewform
 
 ## Lista obecności:
 

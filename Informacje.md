@@ -31,3 +31,12 @@ Wyniki, podpisane imieniem i nazwiskiem, należy przesłać mailem do mnie. Z ka
 - 61 – 70% plus dostateczny (3.5), (skrót słowny: +dst);
 - 51 – 60% dostateczny (3.0), (skrót słowny: dst);
 - poniżej 50% niedostateczny (2.0), (skrót słowny: ndst).
+
+## Wstępny plan zajęć
+
+1. **Wstęp** - skąd się biorą leki, bazy danych (sekwencje)
+1. **Bazy danych / małe molekuły** - MarvinSketch
+1. **KNIME**
+1. **PyMOL**
+1. **Dokowanie?**
+1. **...**

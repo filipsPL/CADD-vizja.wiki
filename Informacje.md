@@ -4,7 +4,7 @@
 
 ## Kontakt
 
-![kontakt](https://img.shields.io/badge/unknown-%40vizja.net-orange.svg)
+![kontakt](https://img.shields.io/badge/f.stefaniak-%40vizja.net-orange.svg)
 
 ## Lista obecności:
 

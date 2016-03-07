@@ -15,3 +15,6 @@
 * [Wstęp](struktury-wstep) - formaty struktur chemicznych
 * [MarvinSkech](marvin) - rysowanie i przewidywanie
 
+# KNIME
+
+* [Instalacja](KNIME-instalacja)

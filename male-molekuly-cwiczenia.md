@@ -6,9 +6,9 @@
 
 * Który ze znalezionych związków ma największe Ki (inhibition constant) do receptora kanabinoidowego CB2 (ang: Cannabinoid CB2 receptor)?
 
-* Znaleźć strukturę zarejestrowanych leków których targetem jest RNA.
+* Znaleźć strukturę zarejestrowanych leków których celem terapeutycznym (targetem) jest RNA.
 * listę leków stosowanych w cukrzycy (Antidiabetic)
-* listę toksyn - alkaloidów zawartch w grzybach
+* listę toksyn - alkaloidów zawartych w grzybach
 * znaleźć najlepsze potencjalne bioizostery dla 3-metyloindolu (R w pozycji 5)
 
 * znaleźć inhibitory kinaz zawierające szkielet 3-metyloindolu ([hint](http://www.eidogen-sertanty.com/kinasekb.php))
@@ -26,7 +26,6 @@
  - ... lub jego fenylosulfonowa pochodna
 
 * czy siarczan amfetaminy (Amphetamine Sulfate) ma gorzki smak?
-
 
 
 - Glutation (ang: glutathione):

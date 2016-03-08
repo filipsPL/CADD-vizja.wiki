@@ -10,7 +10,7 @@
  * [Małe molekuły - ćwiczenia](male-molekuly-cwiczenia)
 
 # Struktury chemiczne
-* Wstęp: parametry fizyko-chemiczne (µ wykład)
+* Wstęp: [parametry fizyko-chemiczne](https://filipspl.github.io/CADD-PW/fiz-chem.html#/) (µ wykład)
 * [Ćwiczenia wstępne](struktury cwiczenie wstepne)
 * [Wstęp](struktury-wstep) - formaty struktur chemicznych
 * [MarvinSkech](marvin) - rysowanie i przewidywanie

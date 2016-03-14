@@ -15,7 +15,7 @@
 * [Wstęp](struktury-wstep) - formaty struktur chemicznych
 * [MarvinSkech](marvin) - rysowanie i przewidywanie
 
-# Podsumowanie
+### Podsumowanie
 * [Sprawdzian 1](spr1)
 
 # KNIME

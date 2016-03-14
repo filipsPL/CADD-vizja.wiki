@@ -7,6 +7,8 @@
 
 Program można pobrać za darmo (wymagana rejestracja) ze [strony producenta](https://www.chemaxon.com/download/marvin-suite/#mbeans) (Marvin Beans). Dostępne wersje na platformy Linux, Windows, Mac.
 
+Online: https://marvinjs-demo.chemaxon.com/latest/demo.html
+
 # Instalacja na zajęciach
 
 ### Sposób 1 - zalecany

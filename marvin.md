@@ -18,11 +18,8 @@ LINK: https://drive.google.com/open?id=0BzihwPp5SF23eHkyTUdCMUFaYjg
 * uruchamiamy terminal (Start - terminal) lub skrót klawiszowy `ctrl`+`alt`+`t`
 * tworzymy katalog: `mkdir marvin`
 * `cd marvin`
-* ściągamy marvina: `wget http://10.26.16.76/~wchem/marvinbeans-15.10.19.0-linux_with_jre64.sh`
-* uruchamiamy instalację: `bash marvinbeans-15.10.19.0-linux_with_jre64.sh`
-* `cd MarvinBeans3`
-* Uruchamiamy program poleceniem: `./MarvinSketch64` lub klikając na ikonkę na pulpicie.
-
+* ściągamy marvina
+* uruchamiamy instalację: `bash marvinbeans-...`
 # Pomoc
 
 [MarvinSketch User's Guide](https://docs.chemaxon.com/display/marvinsketch/MarvinSketch+User's+Guide)

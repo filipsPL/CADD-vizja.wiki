@@ -7,8 +7,10 @@
 
 Program można pobrać za darmo (wymagana rejestracja) ze [strony producenta](https://www.chemaxon.com/download/marvin-suite/#mbeans) (Marvin Beans). Dostępne wersje na platformy Linux, Windows, Mac.
 
-Online: https://marvinjs-demo.chemaxon.com/latest/demo.html
-
 :bulb: LINK: https://drive.google.com/file/d/0BzihwPp5SF23eHkyTUdCMUFaYjg/view?usp=sharing
 
+## Help
+
 [MarvinSketch User's Guide](https://docs.chemaxon.com/display/marvinsketch/MarvinSketch+User's+Guide)
+
+Online: https://marvinjs-demo.chemaxon.com/latest/demo.html

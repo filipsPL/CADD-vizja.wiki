@@ -11,15 +11,4 @@ Online: https://marvinjs-demo.chemaxon.com/latest/demo.html
 
 :bulb: LINK: https://drive.google.com/file/d/0BzihwPp5SF23eHkyTUdCMUFaYjg/view?usp=sharing
 
-# Instalacja na zajęciach
-
-### Sposób 1 - zalecany
-
-* uruchamiamy terminal (Start - terminal) lub skrót klawiszowy `ctrl`+`alt`+`t`
-* tworzymy katalog: `mkdir marvin`
-* `cd marvin`
-* ściągamy marvina
-* uruchamiamy instalację: `bash marvinbeans-...`
-# Pomoc
-
 [MarvinSketch User's Guide](https://docs.chemaxon.com/display/marvinsketch/MarvinSketch+User's+Guide)

@@ -9,7 +9,7 @@ Program można pobrać za darmo (wymagana rejestracja) ze [strony producenta](ht
 
 Online: https://marvinjs-demo.chemaxon.com/latest/demo.html
 
-LINK: https://drive.google.com/open?id=0BzihwPp5SF23eHkyTUdCMUFaYjg
+:bulb: LINK: https://drive.google.com/file/d/0BzihwPp5SF23eHkyTUdCMUFaYjg/view?usp=sharing
 
 # Instalacja na zajęciach
 

@@ -23,3 +23,8 @@
 # KNIME
 
 * [Instalacja](KNIME-instalacja)
+
+
+# PyMOL
+
+* [Instalacja](Instalacja-pymol)

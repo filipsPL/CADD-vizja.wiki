@@ -6,6 +6,6 @@ On virtualbox you have to install "Guest Additions". There is no need to set a r
 
 In Ubuntu open a terminal, navigate to cd folder (usually /media/VBOXADDITIONS*) and run
 
-`sh ./VBoxLinuxAdditions.run`
+`sudo sh ./VBoxLinuxAdditions.run`
 
 Note that you should have a working compiler gcc/g++

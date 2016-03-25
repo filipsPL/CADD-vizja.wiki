@@ -13,5 +13,6 @@ W programie MarvinSketch narysować cząsteczkę adrenaliny wg wzoru, podpisać 
 
 ![zadanie2](https://raw.githubusercontent.com/filipsPL/CADD-vizja/master/rzeczy/adrenalina.png)
 
-Dla narysowanej struktury przewidzieć rozkład cząsteczek w zależności od pH (Calculations - protonation - pKa) (wkleić wykres).
+- zapisać jako mrv (załączyć plik)
+- Dla narysowanej struktury przewidzieć rozkład cząsteczek w zależności od pH (Calculations - protonation - pKa) (wkleić wykres).
 

@@ -1,3 +1,5 @@
+## Dane do ćwiczeń
+- pobieramy z bazy danych chembldb: https://www.ebi.ac.uk/chembl/compound
 ## Troubleshooting
 
 czyli często spotykane problemy

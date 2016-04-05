@@ -1,12 +1,3 @@
-## Spis treści
-  * [Troubleshooting](https://github.com/filipsPL/CADD-PW/wiki/Knime-podstawy#troubleshooting)
-  * [Co jest czym w KNIME](https://github.com/filipsPL/CADD-PW/wiki/Knime-podstawy#co-jest-czym-w-knime)
-  * [Węzły - Nodes](https://github.com/filipsPL/CADD-PW/wiki/Knime-podstawy#węzły---nodes)
-  * [Wejścia - wyjścia nodów](https://github.com/filipsPL/CADD-PW/wiki/Knime-podstawy#wejścia---wyjścia-nodów)
-  * [Opcje węzła](https://github.com/filipsPL/CADD-PW/wiki/Knime-podstawy#opcje-węzła)
-  * [Skróty klawiszowe](https://github.com/filipsPL/CADD-PW/wiki/Knime-podstawy#skróty-klawiszowe)
-  * [Opis niektórych węzłów](https://github.com/filipsPL/CADD-PW/wiki/Knime-podstawy#opis-niektórych-węzłów)
-
 ## Troubleshooting
 
 czyli często spotykane problemy

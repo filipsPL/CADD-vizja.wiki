@@ -23,6 +23,7 @@
 # KNIME
 
 * [Instalacja](KNIME-instalacja)
+* [KNIME - ćwiczenia](knime-cwiczenia)
 
 
 # PyMOL

@@ -17,9 +17,6 @@
 
 * [VirtualBox](VirtualBox)
 
-### Podsumowanie
-* [Sprawdzian 1](spr1)
-
 # KNIME
 
 * [Instalacja](KNIME-instalacja)

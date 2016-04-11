@@ -1,5 +1,6 @@
 ## Dane do ćwiczeń
-- pobieramy z bazy danych chembldb: https://www.ebi.ac.uk/chembl/compound
+- [plik z danymi](https://raw.githubusercontent.com/filipsPL/CADD-vizja/master/rzeczy/JAK2_IC50.csv)
+
 ## Troubleshooting
 
 czyli często spotykane problemy

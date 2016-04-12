@@ -21,6 +21,7 @@
 
 * [Instalacja](KNIME-instalacja)
 * [KNIME - ćwiczenia](knime-cwiczenia)
+  * [KNIME - sprawdzian](knime-zadanie)
 
 
 # PyMOL

@@ -14,8 +14,7 @@ https://docs.google.com/spreadsheets/d/1Go2I_6TI0asHuubEddvC5tTcCY83yRRKRv1fhMn1
 
 Punkty całkowite = 0.5(%obecności) + 0.5(% punktów z zadań)
 
-W trakcie kursu studenci dostaną do wykonania trzy zadania:
-* [ ] Rysowanie struktur chemicznych i liczenie parametrów fizykochemicznych (?)
+W trakcie kursu studenci dostaną do wykonania dwa zadania:
 * [ ] KNIME
 * [ ] PyMOL / Molecular Docking
 

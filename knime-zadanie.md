@@ -18,7 +18,7 @@ Zadanie: skonstruować schemat wg poleceń:
 
 
 ### Dla tych danych:
-1) **zrobić wykres 3D**:
+1) **zrobić wykres 3D** (`2D/3D scatter plot`)
  - na osiach TPSA / logP / AMW
  - punkty pokolorowane wg inhibicji JAK1
  - rozmiar punktów wg AMW

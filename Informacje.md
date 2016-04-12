@@ -1,6 +1,7 @@
 ## Zajęcia
 
 - wtorki, godz. 9:00 - ok. 13:30
+- :warning: ** ODRABIAMY OMINIĘTE ZAJĘCIA 17 MAJA **
 
 ## Kontakt
 

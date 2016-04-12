@@ -12,7 +12,7 @@ Zadanie: skonstruować schemat wg poleceń:
  - `CANONICAL_SMILES` -> `smiles`
  - `STANDARD_VALUE` -> `Inhibicja JAK1 @1uM`
 
-- policzyć parametry fizykochemiczne: logP, TPSA, MW (AMW)
+- policzyć parametry fizykochemiczne: logP, TPSA, MW (AMW) (:bulb: należy najpierw przekształcić SMILES na struktury chemiczne za pomocą `molecule type cast` a potem `RDKit Descriptor Calculator`)
 
 - policzyć pareto rank dla związków maksymalizując inhibicję JAK1 oraz minimalizując masę molową (AMW)
 
@@ -21,7 +21,7 @@ Zadanie: skonstruować schemat wg poleceń:
 1) **zrobić wykres 3D**:
  - na osiach TPSA / logP / AMW
  - punkty pokolorowane wg inhibicji JAK1
- - rozmiar punktów wg logBB
+ - rozmiar punktów wg AMW
  - wykres zapisać jako png
 
 2) wybrać 10 najlepszych związków w rankingu pareto (:bulb: sorter - sort by - pareto rank - ascending; potem partitioning - 10 sztuk, take from top) 

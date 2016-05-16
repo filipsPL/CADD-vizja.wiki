@@ -27,3 +27,4 @@
 # PyMOL
 
 * [Instalacja](Instalacja-pymol)
+* [Użytkowanie](pymol-usage)

@@ -28,3 +28,4 @@
 
 * [Instalacja](Instalacja-pymol)
 * [Użytkowanie](pymol-usage)
+* [Zaliczenie](pymol-zaliczenie) :point_left: 
